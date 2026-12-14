@@ -60,32 +60,27 @@
       items: [
         { name: 'Scikit-learn', verified: true },
         { name: 'Jupyter Notebook', verified: true },
-        { name: 'Google Colab', verified: true },
-        // Optional — enable only when verified:
-        { name: 'PyTorch', verified: false },
-        { name: 'TensorFlow', verified: false }
-      ],
-      optionalNote: {
-        en: 'Additional frameworks can be enabled in script.js once verified.',
-        ar: 'يمكن تفعيل أطر عمل إضافية من ملف script.js عند التحقق منها.'
-      }
+        { name: 'Google Colab', verified: true }
+      ]
+    },
+    {
+      id: 'frontend',
+      icon: 'code',
+      title: { en: 'Front-End', ar: 'الواجهات الأمامية' },
+      items: [
+        { name: 'HTML5', verified: true },
+        { name: 'CSS3', verified: true },
+        { name: 'JavaScript', verified: true },
+        { name: 'React', verified: true }
+      ]
     },
     {
       id: 'deployment',
       icon: 'rocket',
       title: { en: 'Deployment & Development', ar: 'النشر والتطوير' },
       items: [
-        { name: 'Streamlit', verified: true },
-        // Optional — enable only when verified:
-        { name: 'Flask', verified: false },
-        { name: 'FastAPI', verified: false },
-        { name: 'REST APIs', verified: false },
-        { name: 'Docker', verified: false }
-      ],
-      optionalNote: {
-        en: 'Additional deployment tools can be enabled in script.js once verified.',
-        ar: 'يمكن تفعيل أدوات نشر إضافية من ملف script.js عند التحقق منها.'
-      }
+        { name: 'Streamlit', verified: true }
+      ]
     }
   ];
 
@@ -95,8 +90,8 @@
   const PROJECTS_DATA = [
     {
       id: 'project-01',
-      badge: { en: 'PROJECT 01 • ML APPLICATION', ar: 'مشروع 01 • تطبيق تعلم آلة' },
-      image: 'assets/images/project-food-waste.svg',
+      badge: { en: 'NTI TEAM PROJECT', ar: 'مشروع تدريب NTI' },
+      image: 'assets/img/food-waste.jpg',
       imageAlt: {
         en: 'Restaurant Food Waste Prediction analytics and Streamlit interface preview',
         ar: 'معاينة لوحة تحليلات التنبؤ بهدر الطعام في المطاعم'
@@ -106,8 +101,8 @@
         ar: 'التنبؤ بهدر الطعام في المطاعم'
       },
       description: {
-        en: 'A Machine Learning application designed to predict restaurant food waste using inventory-related data and trained predictive models.',
-        ar: 'تطبيق تعلم آلة مصمم للتنبؤ بهدر الطعام في المطاعم باستخدام بيانات المخزون ونماذج تنبؤية مدربة.'
+        en: 'A team project that flags restaurant inventory records at high risk of waste (1,789 records, 8 branches, 31 ingredients). My part: the web interface and the presentation.',
+        ar: 'مشروع جماعي يحدد سجلات مخزون المطاعم المعرضة لخطر هدر مرتفع (1,789 سجل، 8 فروع، 31 مكون). دوري: واجهة الويب والعرض التقديمي.'
       },
       technologies: ['Python', 'Pandas', 'NumPy', 'Scikit-learn', 'Machine Learning', 'Streamlit'],
       features: {
@@ -129,79 +124,16 @@
         ]
       },
       modelName: {
-        en: '[Add Trained Model Name]',
-        ar: '[أضف اسم النموذج المدرب]'
+        en: 'Extra Trees',
+        ar: 'Extra Trees'
       },
       metrics: {
-        en: '[Add Actual Evaluation Metrics]',
-        ar: '[أضف مقاييس التقييم الفعلية]'
+        en: 'ROC-AUC 0.94, recall 85% after threshold tuning',
+        ar: 'ROC-AUC 0.94 و Recall 85% بعد ضبط الـ threshold'
       },
-      githubUrl: '', // Replace with real GitHub repository URL when ready
+      githubUrl: 'https://github.com/MostafaElsayed-cs/Restaurant-Food-Waste-Prediction',
       demoUrl: '',   // Replace with real Live Demo URL when ready
       isFuture: false
-    },
-    {
-      id: 'project-02',
-      badge: { en: 'PROJECT 02 • FUTURE SLOT', ar: 'مشروع 02 • مشروع مستقبلي' },
-      image: 'assets/images/project-future.svg',
-      imageAlt: { en: 'Future ML Project 02 placeholder', ar: 'صورة مؤقتة للمشروع المستقبلي 02' },
-      title: { en: '[Future Project 02 Title]', ar: '[عنوان المشروع المستقبلي 02]' },
-      description: {
-        en: '[Editable project slot — Add verified problem statement, dataset scope, and ML solution summary.]',
-        ar: '[مساحة مشروع قابلة للتعديل — أضف وصف المشكلة والبيانات والحل المعتمد على تعلم الآلة.]'
-      },
-      technologies: ['Python', 'Machine Learning'],
-      features: {
-        en: ['[Add Key Feature 01]', '[Add Key Feature 02]', '[Add Key Feature 03]'],
-        ar: ['[أضف الميزة الرئيسية 01]', '[أضف الميزة الرئيسية 02]', '[أضف الميزة الرئيسية 03]']
-      },
-      modelName: { en: '[Add Model Name]', ar: '[أضف اسم النموذج]' },
-      metrics: { en: '[Add Verified Metrics]', ar: '[أضف المقاييس الفعلية]' },
-      githubUrl: '',
-      demoUrl: '',
-      isFuture: true
-    },
-    {
-      id: 'project-03',
-      badge: { en: 'PROJECT 03 • FUTURE SLOT', ar: 'مشروع 03 • مشروع مستقبلي' },
-      image: 'assets/images/project-future.svg',
-      imageAlt: { en: 'Future ML Project 03 placeholder', ar: 'صورة مؤقتة للمشروع المستقبلي 03' },
-      title: { en: '[Future Project 03 Title]', ar: '[عنوان المشروع المستقبلي 03]' },
-      description: {
-        en: '[Editable project slot — Add verified problem statement, dataset scope, and ML solution summary.]',
-        ar: '[مساحة مشروع قابلة للتعديل — أضف وصف المشكلة والبيانات والحل المعتمد على تعلم الآلة.]'
-      },
-      technologies: ['Python', 'Data Science'],
-      features: {
-        en: ['[Add Key Feature 01]', '[Add Key Feature 02]', '[Add Key Feature 03]'],
-        ar: ['[أضف الميزة الرئيسية 01]', '[أضف الميزة الرئيسية 02]', '[أضف الميزة الرئيسية 03]']
-      },
-      modelName: { en: '[Add Model Name]', ar: '[أضف اسم النموذج]' },
-      metrics: { en: '[Add Verified Metrics]', ar: '[أضف المقاييس الفعلية]' },
-      githubUrl: '',
-      demoUrl: '',
-      isFuture: true
-    },
-    {
-      id: 'project-04',
-      badge: { en: 'PROJECT 04 • FUTURE SLOT', ar: 'مشروع 04 • مشروع مستقبلي' },
-      image: 'assets/images/project-future.svg',
-      imageAlt: { en: 'Future ML Project 04 placeholder', ar: 'صورة مؤقتة للمشروع المستقبلي 04' },
-      title: { en: '[Future Project 04 Title]', ar: '[عنوان المشروع المستقبلي 04]' },
-      description: {
-        en: '[Editable project slot — Add verified problem statement, dataset scope, and ML solution summary.]',
-        ar: '[مساحة مشروع قابلة للتعديل — أضف وصف المشكلة والبيانات والحل المعتمد على تعلم الآلة.]'
-      },
-      technologies: ['Python', 'AI / ML'],
-      features: {
-        en: ['[Add Key Feature 01]', '[Add Key Feature 02]', '[Add Key Feature 03]'],
-        ar: ['[أضف الميزة الرئيسية 01]', '[أضف الميزة الرئيسية 02]', '[أضف الميزة الرئيسية 03]']
-      },
-      modelName: { en: '[Add Model Name]', ar: '[أضف اسم النموذج]' },
-      metrics: { en: '[Add Verified Metrics]', ar: '[أضف المقاييس الفعلية]' },
-      githubUrl: '',
-      demoUrl: '',
-      isFuture: true
     }
   ];
 
@@ -226,7 +158,7 @@
   const TRANSLATIONS = {
     en: {
       meta: {
-        title: 'Mostafa Sliem | Machine Learning & AI Engineer'
+        title: 'Mostafa Elsayed | Machine Learning Engineer & Front-End Developer'
       },
       a11y: {
         skipLink: 'Skip to main content'
@@ -238,7 +170,7 @@
         home: 'Home',
         about: 'About',
         education: 'Education',
-        experience: 'Experience',
+        experience: 'Training',
         skills: 'Skills',
         projects: 'Projects',
         testimonials: 'Testimonials',
@@ -248,17 +180,18 @@
         langSwitchTo: 'AR'
       },
       hero: {
-        badge: 'Machine Learning & AI Engineer',
+        badge: 'Machine Learning Engineer & Front-End Developer',
         greeting: "Hello, I'm",
-        name: 'Mostafa Sliem',
-        role: 'Machine Learning & AI Engineer',
+        name: 'Mostafa Elsayed',
+        role: 'Machine Learning Engineer & Front-End Developer',
         focusPrefix: 'Specializing in:',
         specialties: [
           'Machine Learning Pipelines',
           'Predictive Modeling',
           'Data Preprocessing & EDA',
           'Feature Engineering',
-          'Interactive AI Applications'
+          'Interactive AI Applications',
+          'Front-End Development'
         ],
         description:
           'I am passionate about transforming raw data into meaningful insights and building intelligent solutions using Machine Learning and Artificial Intelligence.',
@@ -270,21 +203,20 @@
       about: {
         kicker: '01 / INTRODUCTION',
         title: 'About Me',
-        p1: "I'm Mostafa Sliem, a Computer Science enthusiast focused on Machine Learning and Artificial Intelligence.",
+        p1: "I'm Mostafa Elsayed, a Computer Science enthusiast focused on Machine Learning and Front-End Development.",
         p2: "I'm passionate about transforming raw data into reliable, intelligent solutions through data preprocessing, feature engineering, model training, evaluation, and practical ML applications.",
         p3: 'I continuously develop my technical skills by building practical projects and exploring modern AI technologies.',
         pill1: 'End-to-End ML Pipelines',
         pill2: 'Feature Engineering & Optimization',
         pill3: 'Interactive AI Applications',
         stats: {
-          expLabel: 'Years of Experience',
-          projectsLabel: 'Completed ML Projects',
-          modelsLabel: 'Deployed Models / Pipelines',
-          specLabel: 'Main Specialization',
-          specValue: 'Machine Learning & AI',
-          specNote: 'Predictive Modeling & Data Science',
-          placeholder: '[Add Real Number]',
-          editableNote: 'Editable metric'
+          expLabel: 'Computer Science',
+          expNote: 'Tiba Higher Institute',
+          projectsLabel: 'NTI Training',
+          projectsNote: 'Machine Learning for Data Analysis',
+          specLabel: 'Focus',
+          specValue: 'ML & Front-End',
+          specNote: 'Predictive models and web interfaces'
         }
       },
       education: {
@@ -292,29 +224,15 @@
         title: 'My Education',
         institution: 'Tiba Higher Institute for Computers',
         department: 'Department of Computer Science',
-        periodPlaceholder: '[Add Study Period]',
-        gradLabel: 'Graduation Year',
-        gradPlaceholder: '[Add Graduation Year]',
-        courseworkLabel: 'Relevant Coursework',
-        courseworkPlaceholder: '[Add Relevant Coursework]',
-        projectsLabel: 'Academic Projects',
-        projectsPlaceholder: '[Add Academic Projects]'
+        gradLabel: 'Expected graduation'
       },
       experience: {
-        kicker: '03 / CAREER TIMELINE',
-        title: 'Professional Experience',
-        noticeTitle: 'Hands-On Practical Project Focus',
-        noticeText:
-          'Currently focused on practical Machine Learning & AI project development, model experimentation, and end-to-end data pipelines. Verified employment, internships, and client engagements will be added here as they become available.',
-        template: {
-          role: '[Add Job Title / Internship Role]',
-          company: '[Add Company / Organization Name]',
-          period: '[Add Employment Period]',
-          respTitle: 'Key Responsibilities',
-          respPlaceholder: '[Add verified responsibilities when employment details are available]',
-          achTitle: 'Achievements',
-          achPlaceholder: '[Add verified achievements and measurable impact]'
-        }
+        kicker: '03 / TRAINING',
+        title: 'Training',
+        role: 'Machine Learning for Data Analysis',
+        company: 'National Telecommunication Institute (NTI)',
+        period: 'Oct – Dec 2026',
+        details: 'Final team project: Restaurant Food Waste Prediction. I built the web interface and prepared the presentation.'
       },
       skills: {
         kicker: '04 / CAPABILITIES',
@@ -374,7 +292,7 @@
           messageLabel: 'Message',
           messagePlaceholder: 'Tell me about your project or inquiry...',
           submit: 'Send Message',
-          note: 'Form endpoint not connected yet — submitting will validate your message and offer direct Email or WhatsApp delivery.',
+          note: 'Your message is sent through email or WhatsApp.',
           errMissing: 'Please complete all fields with a valid email address before continuing.',
           readyTitle: 'Message validated — ready for direct delivery via Email or WhatsApp:',
           openEmail: 'Open in Email App',
@@ -385,7 +303,7 @@
       },
       footer: {
         tagline: 'Turning data into intelligent, scalable solutions.',
-        copyright: '© 2026 Mostafa Sliem. All Rights Reserved.'
+        copyright: '© 2026 Mostafa Elsayed. All Rights Reserved.'
       },
       toasts: {
         emailCopied: 'Email address copied to clipboard!',
@@ -398,7 +316,7 @@
     },
     ar: {
       meta: {
-        title: 'مصطفى سليم | مهندس تعلم الآلة والذكاء الاصطناعي'
+        title: 'مصطفى السيد | مهندس تعلم آلة ومطور واجهات أمامية'
       },
       a11y: {
         skipLink: 'الانتقال إلى المحتوى الرئيسي'
@@ -410,7 +328,7 @@
         home: 'الرئيسية',
         about: 'عني',
         education: 'التعليم',
-        experience: 'الخبرة',
+        experience: 'التدريب',
         skills: 'المهارات',
         projects: 'المشاريع',
         testimonials: 'آراء العملاء',
@@ -420,17 +338,18 @@
         langSwitchTo: 'EN'
       },
       hero: {
-        badge: 'مهندس تعلم الآلة والذكاء الاصطناعي',
+        badge: 'مهندس تعلم آلة ومطور واجهات أمامية',
         greeting: 'مرحباً، أنا',
-        name: 'مصطفى سليم',
-        role: 'مهندس تعلم الآلة والذكاء الاصطناعي',
+        name: 'مصطفى السيد',
+        role: 'مهندس تعلم آلة ومطور واجهات أمامية',
         focusPrefix: 'أركز على:',
         specialties: [
           'بناء أنظمة تعلم الآلة',
           'النمذجة التنبؤية',
           'معالجة وتحليل البيانات',
           'هندسة الخصائص',
-          'تطبيقات الذكاء الاصطناعي التفاعلية'
+          'تطبيقات الذكاء الاصطناعي التفاعلية',
+          'تطوير الواجهات الأمامية'
         ],
         description:
           'شغوف بتحويل البيانات الخام إلى رؤى ذات قيمة وبناء حلول ذكية باستخدام تقنيات تعلم الآلة والذكاء الاصطناعي.',
@@ -442,21 +361,20 @@
       about: {
         kicker: '01 / نبذة تعريفية',
         title: 'من أنا',
-        p1: 'أنا مصطفى سليم، شغوف بعلوم الحاسب ومتخصص في مجالي تعلم الآلة والذكاء الاصطناعي.',
+        p1: 'أنا مصطفى السيد، شغوف بعلوم الحاسب ومتخصص في تعلم الآلة وتطوير الواجهات الأمامية.',
         p2: 'أهتم بتحويل البيانات الخام إلى حلول ذكية وموثوقة من خلال تنظيف البيانات، هندسة الخصائص، تدريب النماذج، تقييمها، وبناء تطبيقات عملية لتعلم الآلة.',
         p3: 'أعمل باستمرار على تطوير مهاراتي التقنية من خلال تنفيذ مشاريع تطبيقية واستكشاف أحدث تقنيات الذكاء الاصطناعي.',
         pill1: 'خطوط إنتاج تعلم الآلة المتكاملة',
         pill2: 'هندسة الخصائص وتحسين النماذج',
         pill3: 'تطبيقات ذكاء اصطناعي تفاعلية',
         stats: {
-          expLabel: 'سنوات الخبرة',
-          projectsLabel: 'مشاريع تعلم الآلة المكتملة',
-          modelsLabel: 'النماذج والأنظمة المنشورة',
-          specLabel: 'التخصص الرئيسي',
-          specValue: 'تعلم الآلة والذكاء الاصطناعي',
-          specNote: 'النمذجة التنبؤية وعلوم البيانات',
-          placeholder: '[أضف الرقم الفعلي]',
-          editableNote: 'مؤشر قابل للتعديل'
+          expLabel: 'علوم الحاسب',
+          expNote: 'معهد طيبة العالي',
+          projectsLabel: 'تدريب NTI',
+          projectsNote: 'تعلم الآلة لتحليل البيانات',
+          specLabel: 'التخصص',
+          specValue: 'تعلم الآلة والواجهات',
+          specNote: 'نماذج تنبؤية وواجهات ويب'
         }
       },
       education: {
@@ -464,29 +382,15 @@
         title: 'التعليم',
         institution: 'معهد طيبة العالي للحاسب والعلوم الإدارية',
         department: 'قسم علوم الحاسب',
-        periodPlaceholder: '[أضف فترة الدراسة]',
-        gradLabel: 'سنة التخرج',
-        gradPlaceholder: '[أضف سنة التخرج]',
-        courseworkLabel: 'المقررات الدراسية ذات الصلة',
-        courseworkPlaceholder: '[أضف المقررات الدراسية ذات الصلة]',
-        projectsLabel: 'المشاريع الأكاديمية',
-        projectsPlaceholder: '[أضف المشاريع الأكاديمية]'
+        gradLabel: 'التخرج المتوقع'
       },
       experience: {
-        kicker: '03 / المسار المهني',
-        title: 'الخبرة المهنية',
-        noticeTitle: 'تركيز عملي على المشاريع التطبيقية',
-        noticeText:
-          'أركز حالياً على تطوير مشاريع تعلم الآلة والذكاء الاصطناعي التطبيقية، وتجربة النماذج، وبناء مسارات معالجة البيانات المتكاملة. ستُضاف الخبرات الوظيفية والتدريبات الموثقة هنا عند توفرها.',
-        template: {
-          role: '[أضف المسمى الوظيفي / دور التدريب]',
-          company: '[أضف اسم الشركة / المؤسسة]',
-          period: '[أضف فترة العمل]',
-          respTitle: 'المسؤوليات الرئيسية',
-          respPlaceholder: '[أضف المسؤوليات الموثقة عند توفر تفاصيل العمل]',
-          achTitle: 'الإنجازات',
-          achPlaceholder: '[أضف الإنجازات الموثقة والأثر الفعلي]'
-        }
+        kicker: '03 / التدريب',
+        title: 'التدريب',
+        role: 'تعلم الآلة لتحليل البيانات',
+        company: 'المعهد القومي للاتصالات (NTI)',
+        period: 'أكتوبر – ديسمبر 2026',
+        details: 'مشروع التخرج من التدريب مع فريق: التنبؤ بهدر الطعام في المطاعم. قمت ببناء واجهة الويب وإعداد العرض التقديمي.'
       },
       skills: {
         kicker: '04 / القدرات التقنية',
@@ -546,7 +450,7 @@
           messageLabel: 'الرسالة',
           messagePlaceholder: 'اكتب تفاصيل مشروعك أو استفسارك هنا...',
           submit: 'إرسال الرسالة',
-          note: 'نموذج التواصل غير مربوط بخادم حالياً — عند الإرسال سيتم التحقق من البيانات وتوفير خيار الإرسال المباشر عبر البريد أو واتساب.',
+          note: 'يتم إرسال رسالتك عبر البريد أو واتساب.',
           errMissing: 'يرجى تعبئة جميع الحقول وإدخال بريد إلكتروني صحيح قبل المتابعة.',
           readyTitle: 'تم التحقق من رسالتك — يمكنك إرسالها مباشرة عبر البريد الإلكتروني أو واتساب:',
           openEmail: 'فتح تطبيق البريد',
@@ -557,7 +461,7 @@
       },
       footer: {
         tagline: 'تحويل البيانات إلى حلول ذكية وقابلة للتوسع.',
-        copyright: '© 2026 مصطفى سليم. جميع الحقوق محفوظة.'
+        copyright: '© 2026 مصطفى السيد. جميع الحقوق محفوظة.'
       },
       toasts: {
         emailCopied: 'تم نسخ البريد الإلكتروني بنجاح!',
@@ -903,7 +807,7 @@
 
       const demoBtnHtml = hasDemo
         ? '<a href="' + escapeHtml(project.demoUrl) + '" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">' + escapeHtml(t('projects.demoBtn')) + '</a>'
-        : '<button type="button" class="btn btn-outline btn-sm btn-disabled-placeholder js-missing-demo">' + escapeHtml(t('projects.demoPending')) + '</button>';
+        : '';
 
       card.innerHTML =
         '<div class="project-media">' +
@@ -918,11 +822,11 @@
         '<div class="project-metrics-box">' +
         '<div class="project-metric-item">' +
         '<span class="meta-label">' + escapeHtml(t('projects.modelLabel')) + '</span>' +
-        '<span class="placeholder-value">' + escapeHtml(localizeValue(project.modelName)) + '</span>' +
+        '<span>' + escapeHtml(localizeValue(project.modelName)) + '</span>' +
         '</div>' +
         '<div class="project-metric-item">' +
         '<span class="meta-label">' + escapeHtml(t('projects.metricsLabel')) + '</span>' +
-        '<span class="placeholder-value">' + escapeHtml(localizeValue(project.metrics)) + '</span>' +
+        '<span>' + escapeHtml(localizeValue(project.metrics)) + '</span>' +
         '</div>' +
         '</div>' +
         '<div class="project-actions">' + githubBtnHtml + demoBtnHtml + '</div>' +
